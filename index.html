@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Avatar Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f1a;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem 1rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: #888;
+            margin-top: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .avatar-container {
+            width: 90%;
+            max-width: 960px;
+            margin: 1.5rem auto;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 0 40px rgba(102, 126, 234, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .avatar-container iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: block;
+            border: none;
+        }
+
+        .hint {
+            text-align: center;
+            color: #666;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+            padding-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Interactive AI Avatar</h1>
+        <p>Click the avatar and start talking — it will respond in real time.</p>
+    </header>
+
+    <div class="avatar-container">
+        <iframe
+            src="https://embed.liveavatar.com/v1/1a06b4db-2dee-474c-8614-bbfd15ddd978"
+            allow="microphone"
+            title="LiveAvatar Embed">
+        </iframe>
+    </div>
+
+    <p class="hint">Make sure to allow microphone access when prompted.</p>
+</body>
+</html>
